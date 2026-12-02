@@ -170,22 +170,6 @@ struct SketchTextFieldStyle: TextFieldStyle {
     }
 }
 
-struct SketchHeadSticker: View {
-    let name: String
-
-    var body: some View {
-        Image(name)
-            .resizable()
-            .scaledToFit()
-            .clipShape(RoundedRectangle(cornerRadius: 22))
-            .padding(5)
-            .background { SketchCardBackground(fill: .white) }
-            .rotationEffect(.degrees(-4))
-            .accessibilityHidden(true)
-            .allowsHitTesting(false)
-    }
-}
-
 struct SketchCheckmark: View {
     let isSelected: Bool
 

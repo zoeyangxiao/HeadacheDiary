@@ -156,8 +156,11 @@ struct DiaryRootView: View {
                                 Section {
                                     if sortedEntries.isEmpty {
                                         VStack(spacing: 12) {
-                                            SketchHeadSticker(name: "PreviewSoft")
+                                            Image("RecordEmptyHead")
+                                                .resizable()
+                                                .scaledToFit()
                                                 .frame(width: 100, height: 100)
+                                                .accessibilityHidden(true)
                                             Text("还没有头痛记录").font(.headline)
                                             Text("点击右上角的加号，记录一次发作。")
                                                 .foregroundStyle(.secondary)
